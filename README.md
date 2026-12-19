@@ -12,12 +12,12 @@ rather than panic or sentinel values.
 
 ## Requirements and installation
 
-- `lamc` 1.18.0 or newer including 2.x (`>=1.18, <5`).
+- `lamc` 5.0 or newer (`>=5.0, <6`).
 - Go capable of building `github.com/redis/go-redis/v9 v9.19.0`.
 - A Redis-compatible server for runtime use and integration tests.
 
 ```bash
-lamc install @lam/redis@2.0.4
+lamc install @lam/redis@2.1.0
 # or
 lamc install https://github.com/thallium-solutions/lam-redis.git
 ```
